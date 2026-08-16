@@ -1,0 +1,215 @@
+{
+  "contract": {
+    "type": "Requirements",
+    "name": "Kokopelli Trainer Requirements",
+    "version": "1.3",
+    "status": "PASS"
+  },
+  "metadata": {
+    "project": "Kokopelli Trainer",
+    "artifact": "requirements_kokopelli_trainer_v1_3.json",
+    "methodology": {
+      "platform": "Mercury",
+      "development_method": "HLA",
+      "validation_method": "TVDM"
+    }
+  },
+  "product": {
+    "name": "Kokopelli Trainer",
+    "type": "AI-First Learning Application",
+    "mission": "Demonstrate AI-first software development through an educational application whose behavior is defined by a Mercury AI Program."
+  },
+  "business_objective": {
+    "statement": "Deliver a production-quality portfolio application demonstrating Mercury AI Programming."
+  },
+  "product_objective": {
+    "statement": "Teach users through adaptive Socratic learning using a Mercury AI Program."
+  },
+  "scope": {
+    "included": [
+      "Web application",
+      "Learning prompt entry",
+      "Session-based learning",
+      "Adaptive Socratic instruction",
+      "Google Cloud deployment",
+      "Mathematics AI Program"
+    ],
+    "excluded": [
+      "Authentication",
+      "Persistent user accounts",
+      "Multiple AI Programs",
+      "Long-term progress tracking",
+      "Administrative functions"
+    ]
+  },
+  "workflow": [
+    {
+      "id": "WF-001",
+      "step": 1,
+      "name": "Open application"
+    },
+    {
+      "id": "WF-002",
+      "step": 2,
+      "name": "Enter learning prompt"
+    },
+    {
+      "id": "WF-003",
+      "step": 3,
+      "name": "Start learning session"
+    },
+    {
+      "id": "WF-004",
+      "step": 4,
+      "name": "Determine learning objective"
+    },
+    {
+      "id": "WF-005",
+      "step": 5,
+      "name": "Present brief explanation"
+    },
+    {
+      "id": "WF-006",
+      "step": 6,
+      "name": "Begin Socratic instruction"
+    },
+    {
+      "id": "WF-007",
+      "step": 7,
+      "name": "Receive student response"
+    },
+    {
+      "id": "WF-008",
+      "step": 8,
+      "name": "Adapt instruction"
+    },
+    {
+      "id": "WF-009",
+      "step": 9,
+      "name": "Repeat until mastery"
+    },
+    {
+      "id": "WF-010",
+      "step": 10,
+      "name": "Complete learning session"
+    }
+  ],
+  "functional_requirements": [
+    {
+      "id": "REQ-001",
+      "priority": "Required",
+      "statement": "Accept natural language learning prompts."
+    },
+    {
+      "id": "REQ-002",
+      "priority": "Required",
+      "statement": "Execute a Mercury AI Program that defines application behavior independently of the traditional runtime."
+    },
+    {
+      "id": "REQ-003",
+      "priority": "Required",
+      "statement": "Determine the learner's objective."
+    },
+    {
+      "id": "REQ-004",
+      "priority": "Required",
+      "statement": "Display the learning objective."
+    },
+    {
+      "id": "REQ-005",
+      "priority": "Required",
+      "statement": "Present an introductory explanation."
+    },
+    {
+      "id": "REQ-006",
+      "priority": "Required",
+      "statement": "Conduct adaptive Socratic instruction."
+    },
+    {
+      "id": "REQ-007",
+      "priority": "Required",
+      "statement": "Maintain session context."
+    },
+    {
+      "id": "REQ-008",
+      "priority": "Required",
+      "statement": "Adapt instruction using learner responses."
+    },
+    {
+      "id": "REQ-009",
+      "priority": "Required",
+      "statement": "Determine completion of the learning objective."
+    },
+    {
+      "id": "REQ-010",
+      "priority": "Required",
+      "statement": "Allow a new learning session."
+    }
+  ],
+  "pass_criteria": [
+    {
+      "id": "PASS-001",
+      "validates": [
+        "REQ-001"
+      ],
+      "statement": "Learning prompt accepted."
+    },
+    {
+      "id": "PASS-002",
+      "validates": [
+        "REQ-003",
+        "REQ-004"
+      ],
+      "statement": "Learning objective generated and displayed."
+    },
+    {
+      "id": "PASS-003",
+      "validates": [
+        "REQ-005",
+        "REQ-006"
+      ],
+      "statement": "Adaptive Socratic instruction operates."
+    },
+    {
+      "id": "PASS-004",
+      "validates": [
+        "REQ-007",
+        "REQ-008"
+      ],
+      "statement": "Session context maintained and instruction adapts."
+    },
+    {
+      "id": "PASS-005",
+      "validates": [
+        "REQ-009",
+        "REQ-010"
+      ],
+      "statement": "Learning session completes and can restart."
+    }
+  ],
+  "stop_criteria": {
+    "requirements": [
+      "Requirements contain implementation details."
+    ],
+    "design": [
+      "Design violates approved requirements."
+    ],
+    "implementation": [
+      "Implementation cannot satisfy required functionality."
+    ],
+    "runtime": [
+      "Application cannot complete a learning session."
+    ]
+  },
+  "success_criteria": [
+    "Working AI-first application",
+    "Portfolio-quality demonstration",
+    "Clear separation between requirements and design"
+  ],
+  "lifecycle": {
+    "current": "Requirements",
+    "decision": "PASS",
+    "next": "Design",
+    "authorized_to_proceed": true
+  }
+}

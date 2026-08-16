@@ -1,0 +1,44 @@
+{
+  "contract": {
+    "type": "Validation",
+    "name": "Kokopelli Trainer Validation",
+    "version": "1.3",
+    "status": "PASS"
+  },
+  "technical_tests": {
+    "count": 4,
+    "result": "PASS",
+    "coverage": [
+      "Health route",
+      "UI route and security header",
+      "Prompt validation",
+      "Missing Google Cloud project deterministic STOP"
+    ]
+  },
+  "behavioral_tests": {
+    "count": 3,
+    "result": "PASS",
+    "coverage": [
+      "Echo response is rejected and corrected on retry",
+      "Repeated invalid responses produce deterministic behavioral STOP",
+      "Initial response requires substantive explanation and a Socratic question"
+    ]
+  },
+  "live_provider_test": {
+    "result": "NOT_EXECUTED",
+    "reason": "Packaging environment has no Google Cloud Application Default Credentials or Vertex AI network access.",
+    "required_after_deployment": "Submit a learning prompt on Cloud Run and confirm a Gemini response."
+  },
+  "decision": "PASS",
+  "delivery_authorized": true,
+  "platform_tests": {
+    "result": "PASS (static and mocked)",
+    "coverage": [
+      "No OpenAI runtime references",
+      "Vertex AI configuration contract",
+      "Google Gen AI SDK dependency",
+      "Cloud Run service account authentication design",
+      "Gemini model configuration"
+    ]
+  }
+}

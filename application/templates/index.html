@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kokopelli Engine</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <p class="eyebrow">Mercury AI-First Learning</p>
+      <h1>Kokopelli Engine</h1>
+      <p class="subtitle">Choose a training product and practice through its approved behavioral contract.</p>
+    </header>
+
+    <section id="start-panel" class="card">
+      <label for="product">Training product</label>
+      <select id="product" disabled>
+        <option value="">Loading products…</option>
+      </select>
+      <label for="topic">What would you like to practice or understand?</label>
+      <textarea id="topic" rows="4" placeholder="Enter a topic, question, or practice request."></textarea>
+      <button id="start-button" disabled>Start</button>
+    </section>
+
+    <section id="session-panel" class="hidden">
+      <div class="objective card">
+        <span id="product-label">Selected product</span>
+        <strong id="product-name"></strong>
+      </div>
+      <div class="objective card">
+        <span>Objective</span>
+        <strong id="objective-text"></strong>
+      </div>
+      <div id="transcript" class="transcript card" aria-live="polite"></div>
+      <form id="response-form" class="composer card">
+        <label for="learner-response">Your response</label>
+        <textarea id="learner-response" rows="3" placeholder="Enter your response…"></textarea>
+        <div class="actions">
+          <button type="submit">Continue</button>
+          <button type="button" id="new-session" class="secondary">New session</button>
+        </div>
+      </form>
+    </section>
+    <p id="status" class="status" role="status"></p>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

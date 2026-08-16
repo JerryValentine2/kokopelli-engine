@@ -1,0 +1,126 @@
+{
+  "contract": {
+    "type": "Design",
+    "name": "Kokopelli Trainer Design",
+    "version": "1.3",
+    "status": "PASS"
+  },
+  "metadata": {
+    "project": "Kokopelli Trainer",
+    "artifact": "design_kokopelli_trainer_v1_3.json",
+    "platform": "Mercury",
+    "derived_from": [
+      "requirements_kokopelli_trainer_v1_3.json",
+      "mathematics_AI_program.json",
+      "design_kokopelli_trainer_v1_0.json",
+      "BEH-001 observed echo failure",
+      "runtime_kokopelli_trainer_v1_3.json",
+      "Cloud Run platform validation failure: OpenAI key dependency"
+    ],
+    "change_class": "Minor corrective iteration"
+  },
+  "architecture": {
+    "style": "Stateless web application with client-carried session context",
+    "deployment": "Google Cloud Run container",
+    "components": [
+      {
+        "id": "DES-001",
+        "name": "Browser UI",
+        "responsibility": "Collect learning prompts, display objective and conversation, and retain active session state."
+      },
+      {
+        "id": "DES-002",
+        "name": "Mercury Runtime",
+        "responsibility": "Validate requests, execute the AI Program cartridge, normalize model output, and return only behaviorally valid responses."
+      },
+      {
+        "id": "DES-003",
+        "name": "Cartridge Loader",
+        "responsibility": "Load mathematics_AI_program.json independently of runtime code."
+      },
+      {
+        "id": "DES-004",
+        "name": "Vertex AI Adapter",
+        "responsibility": "Send cartridge instructions, session context, and corrective validation feedback to Gemini through Vertex AI using Cloud Run service account authentication."
+      },
+      {
+        "id": "DES-005",
+        "name": "Structural Output Validator",
+        "responsibility": "Enforce required JSON fields and valid values."
+      },
+      {
+        "id": "DES-006",
+        "name": "Behavioral Validation and Retry Gate",
+        "responsibility": "Reject echoing, missing initial explanation, missing Socratic question, and unsupported completion; retry with failure evidence and STOP after bounded attempts."
+      }
+    ],
+    "data_flow": [
+      "Browser submits prompt and conversation state to POST /api/session.",
+      "Runtime validates the request and invokes the model using the AI Program cartridge.",
+      "Structural validation normalizes the returned JSON.",
+      "Behavioral validation compares the response with the learner input and required phase behavior.",
+      "A failed behavior triggers a corrective retry containing objective failure evidence.",
+      "Only a PASS response reaches the browser; exhausted retries return BEHAVIORAL_VALIDATION_FAILURE."
+    ]
+  },
+  "behavioral_validation": {
+    "id": "BVG-001",
+    "maximum_attempts": 3,
+    "initial_turn_pass_conditions": [
+      "Learner-facing message is not an echo or near-echo of learner input.",
+      "Brief explanation is substantive.",
+      "Learner-facing message asks one Socratic question.",
+      "Instructional action is compatible with teaching and questioning."
+    ],
+    "all_turn_pass_conditions": [
+      "Learner-facing message is present.",
+      "Completion includes evidence of understanding."
+    ],
+    "stop_condition": "All bounded corrective attempts fail behavioral validation."
+  },
+  "api_contracts": [
+    {
+      "method": "POST",
+      "path": "/api/session",
+      "success_addition": {
+        "validation": {
+          "behavioral_status": "PASS",
+          "attempts": "integer"
+        }
+      },
+      "failure": {
+        "code": "BEHAVIORAL_VALIDATION_FAILURE",
+        "status": 502
+      }
+    }
+  ],
+  "version_delta": {
+    "from": "1.1",
+    "to": "1.3",
+    "unchanged": [
+      "Requirements",
+      "AI Program cartridge",
+      "UI architecture",
+      "API route structure",
+      "Behavioral validation rules"
+    ],
+    "changed": [
+      "Replaced OpenAI Responses API with Vertex AI Gemini",
+      "Removed OPENAI_API_KEY dependency",
+      "Added Google Gen AI SDK",
+      "Added Runtime Profile Contract",
+      "Added platform configuration validation",
+      "Updated Cloud Run deployment configuration"
+    ]
+  },
+  "validation": {
+    "decision": "PASS",
+    "rationale": "The design directly corrects BEH-001 while preserving the approved architecture and contracts."
+  },
+  "lifecycle": {
+    "current": "Design",
+    "decision": "PASS",
+    "next": "Implementation",
+    "authorized_to_proceed": true
+  }
+}

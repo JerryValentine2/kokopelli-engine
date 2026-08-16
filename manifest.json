@@ -1,0 +1,125 @@
+{
+  "product": "Kokopelli Trainer",
+  "version": "1.3",
+  "delivery_status": "PASS_FOR_DEPLOYMENT_VALIDATION",
+  "technical_validation": "PASS",
+  "behavioral_validation": "PASS_SCRIPTED_LIVE_PENDING",
+  "behavioral_correction": "BEH-003 / PROC-003 concept introduction sequence and UI rendering",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1280,
+      "sha256": "a80a99f2f5186669aaf33c687eff2956559287101baab1e5711d814e66177b43"
+    },
+    {
+      "path": "application/.dockerignore",
+      "bytes": 30,
+      "sha256": "dbac93f80073232083797ffd0586e24443690752e297f52d273d83b5ca87ce53"
+    },
+    {
+      "path": "application/.env.example",
+      "bytes": 111,
+      "sha256": "1fa4c7274ce72e7fd98f38bc99da2ee107fcb9355a024a7f8e6e6eabc29f4d50"
+    },
+    {
+      "path": "application/Dockerfile",
+      "bytes": 193,
+      "sha256": "41f258f1bf9486e40c9ede0ce224bc8e88f1616ec0ec0863fefd9e71b5f2d0d2"
+    },
+    {
+      "path": "application/__pycache__/app.cpython-313.pyc",
+      "bytes": 7299,
+      "sha256": "c538dcfa0a66daa1957dd4b91e95e714ac11bef7276972de8bbe8aca9b4ed790"
+    },
+    {
+      "path": "application/__pycache__/mercury_runtime.cpython-313.pyc",
+      "bytes": 17648,
+      "sha256": "348d799494706e28bbb7722fc72a77c780353021197767e8ee598bc33640d232"
+    },
+    {
+      "path": "application/app.py",
+      "bytes": 3964,
+      "sha256": "a11f52f4efe0e9fa62a19a305fa53072c9e77790ed42857d1130285ecfe8c43b"
+    },
+    {
+      "path": "application/mathematics_AI_program.json",
+      "bytes": 14330,
+      "sha256": "53b339630855e1ea7c22d8ce74a179356b67dcfe79f04c6d6f0dd93e1b73500e"
+    },
+    {
+      "path": "application/mercury_runtime.py",
+      "bytes": 14119,
+      "sha256": "ff3553926334088963987ace7ebd3d17c55377f891085249f29896232bd0f9a5"
+    },
+    {
+      "path": "application/requirements.txt",
+      "bytes": 27,
+      "sha256": "270789a592d1b1780c025fd45227d925bfe96ede41fe083f2dbcc13c7eff160c"
+    },
+    {
+      "path": "application/static/app.js",
+      "bytes": 2618,
+      "sha256": "053317091264c010361eb46cd67862905e937699a8410553d475c70560c6914d"
+    },
+    {
+      "path": "application/static/styles.css",
+      "bytes": 1797,
+      "sha256": "a1e9bff38760727a87777332affced3f4864dda0c9b832cfc32e77a761edee62"
+    },
+    {
+      "path": "application/templates/index.html",
+      "bytes": 1640,
+      "sha256": "4cc91c3b3977a03a19f05878a84c86fc4a497f61fbe9847e9efa5c775c2e2c05"
+    },
+    {
+      "path": "contracts/design_kokopelli_trainer_v1_3.json",
+      "bytes": 4439,
+      "sha256": "891621859b01170ab16f2c5f60088732a4402fe20cae78b6fe428378cfb78733"
+    },
+    {
+      "path": "contracts/implementation_kokopelli_trainer_v1_3.json",
+      "bytes": 983,
+      "sha256": "ca23dc595f6b8848d3953aff27dfa0292868ec5c955b395de5fa8ee67c0ff451"
+    },
+    {
+      "path": "contracts/mathematics_AI_program.json",
+      "bytes": 14355,
+      "sha256": "8f0cf47e616549154a090380e42f2fe391d85bfd5f81edbd3e097cd73a4539de"
+    },
+    {
+      "path": "contracts/requirements_kokopelli_trainer_v1_3.json",
+      "bytes": 5060,
+      "sha256": "81a2457339507ae4caa5d41a0e24033124ae0d27fbac32ccce59436a7346f73e"
+    },
+    {
+      "path": "contracts/runtime_kokopelli_trainer_v1_3.json",
+      "bytes": 517,
+      "sha256": "2b870dd6cee54dee0c597cc19f20cdc354b3eb67dbe58b258c28a8493a602871"
+    },
+    {
+      "path": "contracts/validation_kokopelli_trainer_v1_3.json",
+      "bytes": 1316,
+      "sha256": "c404f14fa691ba6be6a99a3450f93993c1828f3371534388d9816c6bb1ecf5f3"
+    },
+    {
+      "path": "deployment.md",
+      "bytes": 679,
+      "sha256": "3cfda89bea6debd04aeeec25260671836bd5786549d1fb7419621429a9fb96dd"
+    },
+    {
+      "path": "validation/test_app.py",
+      "bytes": 1893,
+      "sha256": "356f0dae22e57fba322b8cda8ae2e1ebb4043d6f682189e53ef535e1bde75b3d"
+    },
+    {
+      "path": "validation/test_behavior.py",
+      "bytes": 3850,
+      "sha256": "0f101916fc123fdcd7e3dd592f6567867ab207c666ee8b0d3ffda1c84749fe7b"
+    },
+    {
+      "path": "validation/validation_report.md",
+      "bytes": 1329,
+      "sha256": "a6ca0b7e87582165be256e448a0efaebfd5f820dac1928d7133cbb022576fc90"
+    }
+  ]
+}

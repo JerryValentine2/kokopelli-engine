@@ -1,0 +1,20 @@
+{
+  "contract": {
+    "type": "Runtime Profile",
+    "name": "Kokopelli Trainer Runtime Profile",
+    "version": "1.3",
+    "status": "PASS"
+  },
+  "provider": "vertex-ai",
+  "cloud": "gcp",
+  "deployment": "cloud-run",
+  "project": "harmonia-dev-20260204",
+  "location": "us-central1",
+  "model": "gemini-2.5-flash",
+  "authentication": "Application Default Credentials through the Cloud Run service account",
+  "prohibited_dependencies": [
+    "OPENAI_API_KEY",
+    "OPENAI_MODEL",
+    "OpenAI Responses API"
+  ]
+}
